@@ -18,7 +18,7 @@ function App() {
         <Route path="/" element={
             <div className="container py-5 text-center">
               <h1>Selamat Datang</h1>
-              <p className="lead">Silahkan pilih menu</p>
+              <p className="lead">Silahkan pilih menu </p>
             </div>
           } />
         <Route path="/categories" element={<CategoryPage />} />
